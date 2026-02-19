@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dareal-Caleb 80% Winrate Strategy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(-45deg,#0b0f1a,#10182b,#0b0f1a,#1a0f2e);
+    background-size:400% 400%;
+    animation:glowBG 12s ease infinite;
+    color:white;
+    scroll-behavior:smooth;
+    transition:opacity 0.8s ease;
+}
+
+@keyframes glowBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,0.85);
+    padding:15px 0;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#00f7ff;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff00c8;
+    text-shadow:0 0 10px #ff00c8;
+}
+
+section{
+    min-height:100vh;
+    padding:120px 10% 60px 10%;
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.image-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.image-box{
+    height:220px;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,247,255,0.3);
+    transition:0.4s;
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.image-box:hover img{
+    transform:scale(1.1);
+}
+
+.large-image{
+    height:350px;
+    overflow:hidden;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(255,0,200,0.3);
+}
+
+.large-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.rule-box{
+    background:rgba(20,27,45,0.8);
+    padding:20px;
+    margin:20px 0;
+    border-left:5px solid #00f7ff;
+    border-radius:12px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    color:black;
+    font-weight:bold;
+    text-decoration:none;
+    margin-top:20px;
+    transition:0.4s;
+    border-radius:25px;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:black;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#strategy">Strategy</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<h1>Dareal-Caleb 80% Winrate Strategy</h1>
+<p>Precision timing. Liquidity awareness. Structured risk management.</p>
+
+<div class="image-grid">
+<div class="image-box">
+<img src="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg" alt="Trading Chart">
+</div>
+<div class="image-box">
+<img src="https://images.pexels.com/photos/4386367/pexels-photo-4386367.jpeg" alt="Forex Trading">
+</div>
+<div class="image-box">
+<img src="https://images.pexels.com/photos/7567561/pexels-photo-7567561.jpeg" alt="Candlestick Chart">
+</div>
+<div class="image-box">
+<img src="https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg" alt="Stock Market">
+</div>
+</div>
+
+<a href="#strategy" class="btn">View Full Strategy</a>
+</section>
+
+<section id="about">
+<h1>About The Trading Philosophy</h1>
+
+<div class="large-image">
+<img src="https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg" alt="Professional Trader">
+</div>
+
+<p>Professional trading is 80% psychology and 20% execution.</p>
+<p>Capital preservation is priority one.</p>
+<p>Consistency beats aggression.</p>
+</section>
+
+<section id="strategy">
+<h1>Strategy Explanation</h1>
+
+<div class="rule-box">
+<p>✔ Trade only after 9:30 EST</p>
+<p>✔ Respect the middle line</p>
+<p>✔ One clean setup only</p>
+<p>✔ No revenge trading</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h1>Contact</h1>
+<p>Email: calebkiprotich52@gmail.com</p>
+<p>Phone: 0117656254</p>
+</section>
+
+<footer>
+<p>© 2026 Dareal-Caleb Trading Framework</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = window.scrollY;
+        const offset = sec.offsetTop - 400;
+        const height = sec.offsetHeight;
+        if(top >= offset && top < offset + height){
+            sec.classList.add("show");
+        }
+    });
+});
+document.body.style.opacity = 0;
+window.onload = () => { document.body.style.opacity = 1; };
+</script>
+
+</body>
+</html>
